@@ -21,12 +21,13 @@ You can use one integration type or both in the same application.
 
 - PHP 8.2, 8.3, 8.4 or 8.5.
 - Recommended security releases: PHP **8.2.35+**, **8.3.36+**, **8.4.27+** or **8.5.12+**.
-- Laravel 12.
+- Laravel 12 or 13.
+- Laravel 13 requires PHP 8.3 or newer. Laravel 12 is supported for PHP 8.2.
 - Laravel 10 and 11 are end of life and are not supported because they no longer receive security fixes.
 
 PHP 8.5 is recommended for new installations. PHP 8.2 reaches end of life on 31 December 2026. PHP 8.1 and older are not supported and no longer receive security updates from the PHP project.
 
-The test suite runs on PHP 8.2, 8.3, 8.4 and 8.5 in CI.
+The test suite runs on PHP 8.2, 8.3, 8.4 and 8.5 against Laravel 12, and on PHP 8.3, 8.4 and 8.5 against Laravel 13 in CI.
 
 ## Installation
 
