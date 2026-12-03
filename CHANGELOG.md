@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Read-only MCP server (`mcp/`) for documentation search, payment input validation and payment status lookups.
 
+## [1.1.0] - 2026-12-03
+
+### Changed
+
+- Added Laravel 13 support alongside Laravel 12. Laravel 13 requires PHP 8.3 or newer.
+
 ## [1.0.0] - 2026-10-26
 
 ### Added
